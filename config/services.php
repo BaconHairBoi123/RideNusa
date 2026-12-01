@@ -48,5 +48,15 @@ return [
         'username' => env('NEO4J_USERNAME'),
         'password' => env('NEO4J_PASSWORD'),
     ],
+    'supabase' => [
+        'url' => env('SUPABASE_URL'),
+        'key' => env('SUPABASE_KEY'),
+     'bucket' => env('SUPABASE_BUCKET'),
+    ],
+
+    'n8n' => [
+        'bot_api_token' => env('N8N_BOT_API_TOKEN'),
+        'approve_webhook_url' => env('N8N_APPROVE_KNOWLEDGE_WEBHOOK_URL'),
+    ],
 
 ];
