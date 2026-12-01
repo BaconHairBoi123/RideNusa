@@ -44,14 +44,16 @@
                                 <li>
                                     <a href="{{ route('contact') }}">Contact</a>
                                 </li>
-                                <li>
-                                    <a href="#"
-                                        onclick="event.preventDefault(); document.getElementById('logout-form').submit();">Logout</a>
-                                    <form id="logout-form" method="POST" action="{{ route('logout') }}"
-                                        style="display: none;">
-                                        @csrf
-                                    </form>
-                                </li>
+                                @auth
+                                    <li>
+                                        <a href="{{ route('logout') }}"
+                                            onclick="event.preventDefault(); document.getElementById('logout-form').submit();">Logout</a>
+                                        <form id="logout-form" method="POST" action="{{ route('logout') }}"
+                                            style="display: none;">
+                                            @csrf
+                                        </form>
+                                    </li>
+                                @endauth
                             </ul>
                         </div>
                     </div>
